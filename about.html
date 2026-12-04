@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О компании - Velocity Motors</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/common.js" defer></script>
+<script src="js/about.js" defer></script>
+</head>
+<body>
+
+
+<header class="header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">VELOCITY<span>MOTORS</span></a>
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="index.html">О наших авто</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="about.html" class="active">О компании</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <span class="fav-badge" title="Избранное">♥ <span id="fav-count">0</span></span>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Сменить тему">☀️</button>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <h1>О компании</h1>
+      <p class="gray">Поставляем инновационный автотранспорт в Казахстан с 2018 года.</p>
+    </div>
+    <div class="grid stats">
+      <div class="card"><div class="stat-num">5 000+</div><p>довольных клиентов</p></div>
+      <div class="card"><div class="stat-num">8 лет</div><p>на рынке КЗ</p></div>
+      <div class="card"><div class="stat-num">12</div><p>сервисных центров</p></div>
+      <div class="card"><div class="stat-num">99%</div><p>положительных отзывов</p></div>
+    </div>
+    <div class="partners">
+      <div class="partner">CATL Batteries</div>
+      <div class="partner">NVIDIA Drive</div>
+      <div class="partner">BOSCH Auto</div>
+      <div class="partner">Qualcomm Snapdragon</div>
+      <div class="partner">Brembo Brakes</div>
+      <div class="partner">Michelin Pilot</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-cols">
+    <form class="card form-box" id="request-form" action="#" method="post" novalidate>
+      <h2>Заявка на тест-драйв / бронь</h2>
+      <p class="gray" style="margin-bottom: 20px;">Заполните форму, и мы перезвоним вам в течение 15 минут.</p>
+      <div class="row">
+        <div class="field"><label for="name">Ваше имя</label><input id="name" type="text" placeholder="Арман"><span class="error" id="name-error"></span></div>
+        <div class="field"><label for="phone">Номер телефона</label><input id="phone" type="tel" placeholder="+7 (777) 000-00-00"><span class="error" id="phone-error"></span></div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="model">Выберите интересующую модель</label>
+          <select id="model">
+            <option>Zeekr 001 FR</option>
+            <option>Li Auto L9 Max</option>
+            <option>Xiaomi SU7 Max</option>
+            <option>Tesla Model S Plaid</option>
+            <option>BYD Yangwang U8</option>
+            <option>Porsche Taycan Turbo S</option>
+            <option>Mercedes-Benz EQS 580</option>
+            <option>BMW i7 M70</option>
+          </select>
+        </div>
+        <div class="field"><label for="date">Дата тест-драйва</label><input id="date" type="date"><span class="error" id="date-error"></span></div>
+      </div>
+      <div class="field"><label for="msg">Комментарий или пожелания</label><textarea id="msg" placeholder="Например, удобное время..."></textarea></div>
+      <p class="success hidden" id="form-success">Спасибо! Заявка отправлена, мы перезвоним вам в течение 15 минут.</p>
+      <button class="btn" type="submit">Отправить заявку</button>
+    </form>
+    
+    <div class="card contacts">
+      <h2>Контакты дилера</h2>
+      <ul>
+        <li><b>Адрес</b>г. Алматы, пр. Аль-Фараби, 110</li>
+        <li><b>Телефон</b>+7 (727) 000-00-00</li>
+        <li><b>Почта</b>info@velocity-motors.kz</li>
+        <li><b>Время работы</b>Ежедневно с 09:00 до 20:00</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <a class="logo" href="index.html">VELOCITY<span>MOTORS</span></a>
+        <p class="gray">Официальный импортёр технологичных авто.</p>
+      </div>
+      <div>
+        <h4>Страницы</h4>
+        <ul>
+          <li><a href="index.html">О наших авто</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html">О компании</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li>г. Алматы, пр. Аль-Фараби, 110</li>
+          <li>+7 (727) 000-00-00</li>
+          <li>info@velocity-motors.kz</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 Velocity Motors. Все права защищены.</p>
+  </div>
+</footer>
+
+</body>
+</html>

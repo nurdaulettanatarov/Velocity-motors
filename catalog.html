@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог - Velocity Motors</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/common.js" defer></script>
+<script src="js/data.js" defer></script>
+<script src="js/catalog.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">VELOCITY<span>MOTORS</span></a>
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="index.html">О наших авто</a></li>
+        <li><a href="catalog.html" class="active">Каталог</a></li>
+        <li><a href="about.html">О компании</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <span class="fav-badge" title="Избранное">♥ <span id="fav-count">0</span></span>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Сменить тему">☀️</button>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <h1>Каталог автомобилей</h1>
+      <p class="gray">Реальные топовые электромобили и гибриды в наличии.</p>
+    </div>
+    <div class="toolbar">
+      <input type="search" id="search" class="search-input" placeholder="Поиск по названию..." aria-label="Поиск по названию">
+      <select id="sort" class="sort-select" aria-label="Сортировка">
+        <option value="default">Сортировка: по умолчанию</option>
+        <option value="price-asc">Цена: по возрастанию</option>
+        <option value="price-desc">Цена: по убыванию</option>
+        <option value="name-asc">Название: A–Z</option>
+        <option value="name-desc">Название: Z–A</option>
+      </select>
+    </div>
+    <div class="filters" id="filters">
+      <button class="chip active" type="button" data-category="all">Все</button>
+      <button class="chip" type="button" data-category="Седан">Седан</button>
+      <button class="chip" type="button" data-category="SUV">SUV</button>
+      <button class="chip" type="button" data-category="Спорткар">Спорткар</button>
+    </div>
+    <div class="grid" id="cars-grid"></div>
+    <p class="gray empty hidden" id="empty-message">Ничего не найдено. Попробуйте изменить поиск или фильтр.</p>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <h2>Сравнение комплектаций</h2>
+      <p class="gray">На примере Xiaomi SU7.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Параметр</th><th>Standard</th><th>Pro</th><th>Max</th></tr>
+        <tr><td>Привод</td><td>Задний (RWD)</td><td>Задний (RWD)</td><td>Полный (AWD)</td></tr>
+        <tr><td>Мощность</td><td>299 л.с.</td><td>299 л.с.</td><td>673 л.с.</td></tr>
+        <tr><td>Запас хода</td><td>700 км</td><td>830 км</td><td>800 км</td></tr>
+        <tr><td>Разгон 0-100 км/ч</td><td>5.28 с</td><td>5.7 с</td><td>2.78 с</td></tr>
+        <tr><td>Автопилот</td><td>Xiaomi Pilot Pro</td><td>Xiaomi Pilot Max</td><td>Xiaomi Pilot Max (Lidar)</td></tr>
+        <tr><td>Цена</td><td class="blue">18 500 000 ₸</td><td class="blue">21 200 000 ₸</td><td class="blue">24 800 000 ₸</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <a class="logo" href="index.html">VELOCITY<span>MOTORS</span></a>
+        <p class="gray">Официальный импортёр технологичных авто.</p>
+      </div>
+      <div>
+        <h4>Страницы</h4>
+        <ul>
+          <li><a href="index.html">О наших авто</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html">О компании</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li>г. Алматы, пр. Аль-Фараби, 110</li>
+          <li>+7 (727) 000-00-00</li>
+          <li>info@velocity-motors.kz</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 Velocity Motors. Все права защищены.</p>
+  </div>
+</footer>
+
+</body>
+</html>
